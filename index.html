@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MÉTÉO MOBA</title>
+<meta name="description" content="MÉTÉO MOBA : la météo du territoire de Moba et vos amis, dans votre main.">
+<meta name="theme-color" content="#082567">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src https://ntfy.sh https:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 17px/1.5 "Segoe UI", Roboto, system-ui, sans-serif; color: #f5f9ff; background: linear-gradient(160deg, #061a4d, #0b3c9c 55%, #1b7fdb); text-align: center; }
+  main { padding: 28px 22px; max-width: 420px; }
+  img { width: 104px; height: 104px; border-radius: 26px; animation: f 3.5s ease-in-out infinite; }
+  @keyframes f { 50% { transform: translateY(-6px) rotate(-3deg); } }
+  h1 { color: #ffcf26; font-size: 34px; margin: 14px 0 4px; }
+  p { color: #c9dcf7; margin: 8px 0; }
+  a.b { display: block; margin: 14px 0; padding: 14px 18px; border-radius: 14px; font-weight: 700; text-decoration: none; color: #10204d; background: linear-gradient(120deg, #ffdc5a, #ffc400); }
+  a.v { background: linear-gradient(120deg, #2fbf5a, #1d9a45); color: #fff; }
+  .cache { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icone-192.png" alt="">
+  <h1>MÉTÉO MOBA</h1>
+  <p id="etat">Recherche du serveur…</p>
+  <div id="liens" class="cache">
+    <a class="b" id="ouvrir" href="#">Ouvrir MÉTÉO MOBA</a>
+    <a class="b v" id="apk" href="#">Télécharger l'application Android</a>
+    <p>Sur iPhone : ouvrez MÉTÉO MOBA, puis Partager &gt; « Sur l'écran d'accueil ».</p>
+  </div>
+  <p><small>Conçu et développé par l'ingénieur BARUCK TCHANSA PAUL sous la supervision de l'ingénieur DALYOS KAPUTA.</small></p>
+</main>
+<script src="nacl-fast.min.js"></script>
+<script src="lien.js"></script>
+</body>
+</html>
