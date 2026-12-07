@@ -14,7 +14,7 @@
         var e = JSON.parse(ligne); if (e.event !== 'message') return;
         var m = JSON.parse(e.message);
         if (m.k !== CLE || typeof m.a !== 'string' || typeof m.t !== 'number') return;
-        if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/i.test(m.a)) return;
+        if (!/^https:\/\/[a-z0-9]+(-[a-z0-9]+)+\.trycloudflare\.com$/i.test(m.a)) return;
         if (!nacl.sign.detached.verify(new TextEncoder().encode('METEO-MOBA|' + m.a + '|' + m.t), b64(m.s), b64(CLE))) return;
         l.push(m);
       } catch (x) { /* annonce ignorée */ }
